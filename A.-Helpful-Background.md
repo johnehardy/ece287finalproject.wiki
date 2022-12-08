@@ -4,6 +4,6 @@ Dr. Peter Jamieson tasks his ECE287 classes with an open-ended end-of-the-semest
 * Combinational Logic
      - Combinational logic or logic gates that help the computer decide what it needs to do next. This would things like if-else statements. If else statements tell the computer to do this action if a particular statement is true and if it is not to do another. 
 *  Arithmetic Statements 
-     - These are things such as adding, subtracting, and modulus. 
+     -These are things such as adding, subtracting, and modulus. 
 
 With these aspects of digital design and more, our group was able to make a game!
